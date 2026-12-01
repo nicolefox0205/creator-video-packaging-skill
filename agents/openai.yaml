@@ -1,0 +1,7 @@
+interface:
+  display_name: "口播视频包装"
+  short_description: "口播视频画面规划、素材准备、剪辑交付与成片质量检查流程"
+  default_prompt: "用 $talking-head-video-packager 帮我规划这条口播视频的画面，并按当前素材准备剪辑交付流程。"
+
+policy:
+  allow_implicit_invocation: true
